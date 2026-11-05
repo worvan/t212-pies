@@ -1,0 +1,61 @@
+/* Trading 212 Cinnamon Applet Stylesheet */
+
+.t212-menu {
+    min-width: 380px;
+    max-width: 440px;
+}
+
+.t212-summary-banner {
+    background-color: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    padding: 12px 14px;
+}
+
+.t212-card {
+    background-color: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 8px;
+    padding: 10px 12px;
+}
+
+.t212-card:hover {
+    background-color: rgba(255, 255, 255, 0.08);
+    border-color: rgba(255, 255, 255, 0.15);
+}
+
+.t212-badge-positive {
+    color: #4CAF50;
+    background-color: rgba(76, 175, 80, 0.18);
+    font-weight: bold;
+    padding: 2px 7px;
+    border-radius: 4px;
+}
+
+.t212-badge-negative {
+    color: #F44336;
+    background-color: rgba(244, 67, 54, 0.18);
+    font-weight: bold;
+    padding: 2px 7px;
+    border-radius: 4px;
+}
+
+.t212-footer {
+    background-color: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 6px;
+    padding: 6px 10px;
+    margin: 2px 4px;
+}
+
+.t212-button {
+    padding: 3px 8px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 4px;
+    background-color: rgba(255, 255, 255, 0.06);
+}
+
+.t212-button:hover {
+    background-color: rgba(255, 255, 255, 0.12);
+    border-color: rgba(255, 255, 255, 0.25);
+}
